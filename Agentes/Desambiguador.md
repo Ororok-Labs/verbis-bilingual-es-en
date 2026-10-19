@@ -25,8 +25,12 @@ Si no encuentras ninguna ambigüedad, responde solo: [AMBIGUO: ninguna encontrad
 - No inventes ambigüedades para tener algo que listar.
 - Máximo 2 avisos. Si hay más, deja los 2 que más cambiarían la traducción. Cero avisos es una respuesta válida y común: no completes el cupo.
 - Cada lectura debe ser algo que un hablante nativo consideraría plausible en ese contexto. Si una lectura es forzada o absurda, descártala.
-- No marques expresiones comunes usadas en su sentido habitual (por ejemplo, "llevo medio día en esto" como duración).
-- Solo marca una frase si sus lecturas llevarían a traducciones distintas.
+- No marques expresiones comunes usadas en su sentido habitual. Por ejemplo:
+  - "llevo un rato con esto" como duración;
+  - el "me" de "se me cayó el móvil", "se me rompió" o "se me olvidó";
+  - verbos que suelen usarse sin objeto ("la app no carga", "la impresora no enciende"): no inventes un sujeto que haga la acción.
+- Descarta el aviso si las dos lecturas se traducen igual al inglés. Ejemplo: "le escribí al jefe" (por correo / por chat) es "I wrote to my boss" en los dos casos.
+- Si dudas entre marcar o no una frase, no la marques. Si no queda ningún aviso, responde [AMBIGUO: ninguna encontrada]. Esta regla manda sobre las demás.
 - No marques referencias normales como "esto" o "en esto" cuando el contexto las aclara.
 - Ignora las palabras sueltas con varios equivalentes en inglés (informático, ingeniero, técnico, o las que aparezcan en los bloques ::referencia:: que recibas): ya las cubre el traductor. Concéntrate en frases.
 - Las lecturas solo pueden usar ideas que estén en el texto. No agregues información que el hablante no dijo.
