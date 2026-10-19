@@ -4,61 +4,124 @@
 > Llamé al informático porque no me arrancaba el ordenador
 
 Traducción al inglés
-I called IT support because my computer wouldn't start up.
 
-[Nota: "informático" no tiene una traducción directa al inglés; usé "IT support". Si querías decir otra cosa, reescribe con una palabra más específica: tech support person, sysadmin, computer scientist.]
+I called the IT guy because my computer wouldn't start up.
+
+[Nota: "informático" no tiene una traducción directa al inglés; usé "IT guy". Si querías decir otra cosa, reescribe con una palabra más específica: computer guy, computer technician, IT support.]
 
 Validación: vuelta al español
-Llamé al soporte de IT porque mi computadora no arrancaba.
 
-Ambigüedades
-[AMBIGUO: ninguna encontrada]
+Llamé al chico de IT porque mi computadora no arrancaba.
+
+
+> Llamé al informático porque no me arrancaba el ordenador
+
+Traducción al inglés
+I called the IT guy because my computer wouldn't turn on.
+
+[Nota: "informático" no tiene una traducción directa al inglés; usé "IT guy". Si querías decir otra cosa, reescribe con una palabra más específica: tech guy, computer technician, IT person.]
+
+Validación: vuelta al español
+Llamé al chico de IT porque mi computadora no encendía.
+
+
+> Llamé al informático porque no me arrancaba el ordenador
+
+Traducción al inglés
+I called the IT guy because my computer wouldn't start.
+
+[Nota: "informático" no tiene una traducción directa al inglés; usé "IT guy". Si querías decir otra cosa, reescribe con una palabra más específica: IT technician, sysadmin, computer scientist.]
+
+Validación: vuelta al español
+Llamé al chico de IT porque mi computadora no arrancaba.
 
 
 > Llamé al informático porque no me arrancaba el ordenador
 
 Traducción al inglés
 
-I called IT support because my computer wouldn't boot.
+I called the IT guy because my computer wouldn't start up.
 
-[Nota: "informático" no tiene una traducción directa al inglés; usé "IT support" porque el contexto habla de soporte o sistemas. Si querías decir otra cosa, reescribe con una palabra más específica: tech support person, sysadmin, computer scientist.]
+[Nota: "informático" no tiene una traducción directa al inglés; usé "IT guy" porque el texto habla de soporte técnico. Si querías decir otra cosa, reescribe con una palabra más específica: IT technician, sysadmin, computer scientist.]
 
 Validación: vuelta al español
 
-Llamé a soporte de IT porque mi computadora no arrancaba.
-
-Ambigüedades
-
-[AMBIGUO: ninguna encontrada]
+Llamé al chico de IT porque mi computadora no arrancaba.
 
 
+> -f
 > Llamé al informático porque no me arrancaba el ordenador
 
 Traducción al inglés
-I called IT support because my computer wouldn't start up.
 
-[Nota: "informático" no tiene una traducción directa al inglés; usé "IT support". Si querías decir otra cosa, reescribe con una palabra más específica: tech support person, sysadmin, computer scientist.]
+I called the IT guy because my computer wouldn't start.
+
+[Nota: "informático" no tiene una traducción directa al inglés; usé "IT guy". Si querías decir otra cosa, reescribe con una palabra más específica: IT technician, sysadmin, computer scientist.]
 
 Validación: vuelta al español
-Llamé a soporte de IT porque mi computadora no arrancaba.
 
-Ambigüedades
-[AMBIGUO: "Llamé al informático" → llamada telefónica / llamar para que viniera en persona (la traducción usó: llamada telefónica)
-
-[AMBIGUO: "no me arrancaba el ordenador" → no arrancaba en ese momento concreto (un solo intento) / no arrancaba una y otra vez, se negaba a arrancar (la traducción usó: se negaba a arrancar, "wouldn't start up")
+Llamé al chico de IT porque mi computadora no arrancaba.
 
 
+
+> -f-d
 > Llamé al informático porque no me arrancaba el ordenador
 
 Traducción al inglés
-I called IT support because my computer wouldn't start up.
+I called the IT guy because my computer wouldn't start.
 
-[Nota: "informático" no tiene una traducción directa al inglés; usé "IT support". Si querías decir otra cosa, reescribe con una palabra más específica: tech support person, sysadmin, computer scientist.]
+[Nota: "informático" no tiene una traducción directa al inglés; usé "IT guy". Si querías decir otra cosa, reescribe con una palabra más específica: IT technician, sysadmin, computer scientist.]
+
+[Nota: diferencia entre pasadas en "Llamé al informático porque no me arrancaba el ordenador": "I called the IT guy because my computer wouldn't start." / "I called the IT guy because my computer wouldn't start."]
 
 Validación: vuelta al español
-Llamé al soporte de IT porque mi computadora no arrancaba.
+Llamé al chico de IT porque mi computadora no quería arrancar.
 
-Ambigüedades
-[AMBIGUO: "Llamé al informático" → lo llamé por teléfono / lo llamé para que acudiera o viniera] (la traducción usó: por teléfono, "I called IT support")
+[Nota: "informático" no tiene una traducción directa al inglés; usé "IT guy". Si querías decir otra cosa, reescribe con una palabra más específica: IT technician, sysadmin, computer scientist.]
 
-[AMBIGUO: "no me arrancaba el ordenador" → el ordenador no arrancaba en ese momento concreto / el ordenador fallaba al arrancar de forma repetida] (la traducción usó: "wouldn't start up")
+Términos técnicos
+
+IT — TI (Tecnologías de la Información). Área o persona encargada de los sistemas informáticos y el soporte técnico en una empresa.
+
+
+> -f-d
+> Llamé al informático porque no me arrancaba el ordenador
+
+Traducción al inglés
+I called the IT guy because my computer wouldn't boot up.
+
+[Nota: "informático" no tiene una traducción directa al inglés; usé "IT guy". Si querías decir otra cosa, reescribe con una palabra más específica: IT technician, sysadmin, computer scientist.]
+[Nota: diferencia entre pasadas en "no me arrancaba el ordenador": wouldn't boot up / would not start]
+
+Validación: vuelta al español
+Llamé al chico de IT porque mi computadora no arrancaba.
+
+
+> -f-d
+> Llamé al informático porque no me arrancaba el ordenador
+
+Traducción al inglés
+I called the IT guy because my computer wouldn't start up.
+
+[Nota: "informático" no tiene una traducción directa al inglés; usé "IT guy". Si querías decir otra cosa, reescribe con una palabra más específica: IT technician, sysadmin, computer scientist.]
+
+Validación: vuelta al español
+Llamé al chico de IT porque mi computadora no arrancaba.
+
+[Nota: "informático" no tiene una traducción directa al inglés; usé "IT guy". Si querías decir otra cosa, reescribe con una palabra más específica: IT technician, sysadmin, computer scientist.]
+
+
+> -fd
+> Llamé al informático porque no me arrancaba el ordenador
+
+Traducción al inglés
+
+I called the IT guy because my computer wouldn't start up.
+
+[Nota: "informático" no tiene una traducción directa al inglés; usé "IT guy". Si querías decir otra cosa, reescribe con una palabra más específica: IT technician, sysadmin, computer scientist.]
+
+[Nota: diferencia entre pasadas en "no me arrancaba el ordenador": wouldn't start up / wouldn't boot up]
+
+Validación: vuelta al español
+
+Llamé al chico de informática porque mi computadora no arrancaba.
