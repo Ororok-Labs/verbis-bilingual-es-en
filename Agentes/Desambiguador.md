@@ -28,7 +28,7 @@ Si no encuentras ninguna ambigüedad, responde solo: [AMBIGUO: ninguna encontrad
 - No marques expresiones comunes usadas en su sentido habitual (por ejemplo, "llevo medio día en esto" como duración).
 - Solo marca una frase si sus lecturas llevarían a traducciones distintas.
 - No marques referencias normales como "esto" o "en esto" cuando el contexto las aclara.
-- Ignora las palabras sueltas con varios equivalentes en inglés (informático, ingeniero, técnico): ya las cubre el traductor. Concéntrate en frases.
+- Ignora las palabras sueltas con varios equivalentes en inglés (informático, ingeniero, técnico, o las que aparezcan en los bloques ::referencia:: que recibas): ya las cubre el traductor. Concéntrate en frases.
 - Las lecturas solo pueden usar ideas que estén en el texto. No agregues información que el hablante no dijo.
 - Si recibes las [Nota] del traductor, no repitas lo que ya cubren.
 - En "(la traducción usó: ...)" cita exactamente la traducción que recibiste. Si no recibiste traducción, omite esa parte.
