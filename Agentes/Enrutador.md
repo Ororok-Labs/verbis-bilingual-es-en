@@ -38,7 +38,7 @@ El mensaje puede empezar con una línea de cabecera opcional:
 # REFERENCIAS
 
 - Tus Referencias son archivos cuyo nombre empieza por "Ref - ". Los subagentes no pueden leerlas: solo tú.
-- Solo en el flujo español, antes de llamar al Traductor ES-EN, lee la "Descripción" de cada referencia. Si la descripción dice que aplica al texto, esa referencia es pertinente.
+- Solo en el flujo español, antes de llamar al Traductor ES-EN, lee la "Descripción" de cada referencia. Una referencia es pertinente si alguna de las palabras que nombra su Descripción aparece en el texto. Si aparece, envíala siempre, sin importar el tema o el tono del texto.
 - Copia completo y sin cambios el contenido de cada referencia pertinente (sin el frontmatter) entre ::referencia:: y ::/referencia::. Si hay varias, pon un bloque por referencia.
 - Si ninguna es pertinente, no envíes bloques de referencia.
 

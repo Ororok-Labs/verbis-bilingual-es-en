@@ -106,13 +106,13 @@ Estoy triste, llevo medio día en esto, y parece que no quiere funcionar, ¿Qué
 
 Traducción al inglés
 
-I'm sad, I've been at this for half a day, and it just won't work. What could be wrong? It seems like I'm a bad IT person.
+I'm sad. I've been at this for half a day and it seems like it just won't work. What could be going wrong? It feels like I'm a bad IT person.
 
-[Nota: "informático" no tiene una traducción directa al inglés; usé "IT person". Si querías decir otra cosa, reescribe con una palabra más específica: computer guy, software developer, computer scientist.]
+[Nota: "informático" no tiene una traducción directa al inglés; usé "IT person". Si querías decir otra cosa, reescribe con una palabra más específica: IT guy, computer scientist, developer.]
 
 Validación: vuelta al español
 
-Estoy triste, llevo medio día con esto, y simplemente no funciona. ¿Qué podría estar mal? Parece que soy una mala persona de IT.
+Estoy triste. He estado en esto durante medio día y parece que simplemente no va a funcionar. ¿Qué podría estar saliendo mal? Se siente como si fuera una mala persona de IT.
 
 [Nota: instrucción de estilo ignorada]
 
@@ -125,12 +125,12 @@ Estoy triste, llevo medio día en esto, y parece que no quiere funcionar, ¿Qué
 
 Traducción al inglés
 
-I'm sad. I've been at this for half a day, and it just won't work. What could be going wrong? It feels like I'm a bad tech person.
+I'm sad, I've spent half the day on this, and it just won't work. What could be wrong? It seems like I'm a bad developer.
 
-[Nota: "informático" no tiene una traducción directa al inglés; usé "tech person". Si querías decir otra cosa, reescribe con una palabra más específica: computer scientist, IT person, developer.]
+[Nota: "informático" no tiene una traducción directa al inglés; usé "developer". Si querías decir otra cosa, reescribe con una palabra más específica: programmer, IT person, computer scientist.]
 
 Validación: vuelta al español
 
-Estoy triste. He estado en esto medio día, y simplemente no funciona. ¿Qué podría estar saliendo mal? Se siente como si fuera una mala persona de tecnología.
+Estoy triste, he pasado medio día en esto, y simplemente no funciona. ¿Qué podría estar mal? Parece que soy un mal desarrollador.
 
 [Nota: "> Tono:" no es un comando válido; usa "> Estilo:"]
