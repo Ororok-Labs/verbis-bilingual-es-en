@@ -1,4 +1,4 @@
-# Variantes - Informático y ordenador
+# Caso - Informático y ordenador
 
 Frase base:
 

@@ -1,4 +1,4 @@
-# Variantes - Mal desarrollador
+# Caso - Mal desarrollador
 
 Frase base:
 

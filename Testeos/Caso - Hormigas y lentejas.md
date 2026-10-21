@@ -1,4 +1,4 @@
-# Variantes - Hormigas y lentejas
+# Caso - Hormigas y lentejas
 
 Frase base:
 

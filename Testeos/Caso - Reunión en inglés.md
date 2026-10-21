@@ -1,4 +1,4 @@
-# Variantes - Reunión en inglés
+# Caso - Reunión en inglés
 
 Frase base (texto en inglés):
 

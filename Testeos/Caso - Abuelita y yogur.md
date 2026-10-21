@@ -1,4 +1,4 @@
-# Variantes - Abuelita y yogur
+# Caso - Abuelita y yogur
 
 Frase base:
 
