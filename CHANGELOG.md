@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.0.1] - 2026-12-01
+
+### Añadido
+- **Licencia MIT** en `LICENSE`, con la sección correspondiente en los dos README.
+
 ## [3.0.0] - 2026-12-01
 
 El Mind pasa a ser conversacional. La traducción deja de ser el comportamiento por defecto y solo se activa con `/traducir`; todo lo demás se conversa. La cabecera `> Estilo:` se sustituye por el comando `/estilo:`.

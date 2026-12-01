@@ -4,7 +4,7 @@
 
 Conversa contigo y traduce español ↔ inglés cuando se lo pides. Funciona como un Mind (chat con subagentes) en [Venice.ai](https://venice.ai).
 
-Versión actual: **3.0.0** · [Cambios](CHANGELOG.md) · [Arquitectura](docs/arquitectura.md)
+Versión actual: **3.0.1** · [Cambios](CHANGELOG.md) · [Arquitectura](docs/arquitectura.md)
 
 ## Para qué sirve
 
@@ -97,3 +97,7 @@ Lee siempre la validación antes de enviar algo importante.
 | Traductor EN-ES | [`Agentes/Traductor EN-ES.md`](Agentes/Traductor%20EN-ES.md) | Traduce literal. Valida en el flujo español y traduce en el flujo inglés. |
 | Referencias | [`Referencias/`](Referencias) | Decisiones fijas de traducción. Solo las lee el Enrutador, que las pasa al traductor. |
 | Diagrama | [`docs/arquitectura.md`](docs/arquitectura.md) | Cómo está armado el Mind, paso a paso. |
+
+## Licencia
+
+MIT. Ver [`LICENSE`](LICENSE).

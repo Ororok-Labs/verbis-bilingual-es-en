@@ -4,7 +4,7 @@ Contexto para Claude en sesiones futuras. Léelo antes de proponer cambios.
 
 ## Qué es
 
-Verbis Bilingual ES-EN es un Mind de Venice.ai (chat con subagentes): un traductor español ↔ inglés con el que además se conversa. Por defecto conversa; solo traduce cuando el usuario escribe `/traducir`, y entonces devuelve la traducción y una validación literal de vuelta. Es **público** (está en el Mercado de Minds), así que las reglas y referencias valen para todos los usuarios, no solo para el autor. Versión actual: 3.0.0 (ver `CHANGELOG.md`).
+Verbis Bilingual ES-EN es un Mind de Venice.ai (chat con subagentes): un traductor español ↔ inglés con el que además se conversa. Por defecto conversa; solo traduce cuando el usuario escribe `/traducir`, y entonces devuelve la traducción y una validación literal de vuelta. Es **público** (está en el Mercado de Minds), así que las reglas y referencias valen para todos los usuarios, no solo para el autor. Versión actual: ver `CHANGELOG.md`.
 
 ## Estructura
 
@@ -52,13 +52,13 @@ El `TEXTO DE AYUDA` del Enrutador es la fuente de verdad de la lista de comandos
   - *Técnico* (explicaba términos): un traductor no es diccionario ni profesor. Marcaba palabras comunes ("start up"). El diccionario actual es explícito y va aparte.
   - *Banderas* (`-f`, `-t`, `-d`, `-a`, `-r`): el modelo las leía mal (`-f-d` activaba el Técnico).
   - *Vueltas* (`+++`, traducir varias veces): solo producían sinónimos, eran lentas y le pasaban al usuario la idea de que debía elegir palabras.
-  - *`Testeos/`*: los cinco casos con siete variantes se borraron en la 3.0.0. No hay pruebas en el repo.
+  - *`Testeos/`*: los cinco casos con siete variantes se borraron en la 3.0.0. No hay pruebas en el repo, ya que no se podían automatizar y el Mind no es tan complicado para validarlo en la práctica.
 - **Términos técnicos:** se dejan en inglés solo si no tienen un equivalente común en español (*pipeline*, *endpoint*); si lo tienen, se traducen (*daily* → reunión diaria).
 - **Palabras que dependen del contexto:** se marcan solo cuando elegir una opción cambia el sentido. La nota dice "puede decir varias cosas", no "no tiene traducción directa".
 - **Notas:** van todas con la traducción, numeradas desde `Nota 1`; la validación va limpia. La de `/debatir` va siempre. La de `/limpiar` solo si hay backticks.
-- **Backticks:** rodean la palabra o locución, nunca la línea. Una pareja por unidad, sin anidar, y el recuento tiene que ser el doble de las notas.
-- **Diccionario sin web:** lo redacta el Enrutador, explicado en español y con la categoría gramatical completa. El enlace a WordReference es para que el usuario valide, no se consulta. WordReference no tiene antónimos, así que el enlace de `/antónimo:` apunta a la página de sinónimos.
-- **Ejemplos de estilo neutros.** Se quitó "chileno flaite": funcionaba mal y no significa nada para la mayoría de hispanohablantes. Usa ejemplos que sirvan en cualquier país.
+- **Backticks:** rodean la palabra o locución, nunca la línea (a no ser que sea la línea que insta a debatir con Verbis, por ser relevante). Una pareja por unidad, sin anidar, y el recuento tiene que ser el doble de las notas.
+- **Diccionario sin web:** lo redacta el Enrutador, explicado en español y con la categoría gramatical completa. El enlace a WordReference es para que el usuario valide, no se consulta. WordReference no tiene antónimos, así que el enlace de `/antónimo:` apunta a la página de sinónimos. Esta decisión se aplicó ya que Verbis entrega resultados más simples y legibles que el diccionario.
+- **Ejemplos de estilo neutros.** Se quitó "chileno flaite": funcionaba mal y carece de relevancia nada para la mayoría de hispanohablantes. Usa ejemplos que sirvan en cualquier país.
 
 ## Lecciones (importante)
 

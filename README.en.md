@@ -4,7 +4,7 @@
 
 A Spanish ↔ English translator you can talk to. It translates when you ask it to. It runs as a Mind (a chat with subagents) on [Venice.ai](https://venice.ai).
 
-Current version: **3.0.0** · [Changelog](CHANGELOG.md) · [Architecture](docs/arquitectura.en.md)
+Current version: **3.0.1** · [Changelog](CHANGELOG.md) · [Architecture](docs/arquitectura.en.md)
 
 ## What it's for
 
@@ -101,3 +101,7 @@ Always read the validation before sending something important.
 | Diagram | [`docs/arquitectura.en.md`](docs/arquitectura.en.md) | How the Mind is built, step by step. |
 
 The prompts are written in Spanish.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE).
