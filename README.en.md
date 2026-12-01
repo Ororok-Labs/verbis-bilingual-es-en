@@ -2,66 +2,84 @@
 
 [Español](README.md) · **English**
 
-A Spanish ↔ English translator for writing in English **while understanding what you send**. It runs as a Mind (a chat with subagents) on [Venice.ai](https://venice.ai).
+A Spanish ↔ English translator you can talk to. It translates when you ask it to. It runs as a Mind (a chat with subagents) on [Venice.ai](https://venice.ai).
 
-Current version: **2.0.0** · [Changelog](CHANGELOG.md)
+Current version: **3.0.0** · [Changelog](CHANGELOG.md) · [Architecture](docs/arquitectura.en.md)
 
 ## What it's for
 
-When you write in a language you don't master, the risk isn't making mistakes. The risk is **sending something that doesn't say what you meant**. Verbis translates your text and then translates it back to Spanish literally, so you can see what the English really says before you send it.
+When you write in a language you don't master, the risk isn't making mistakes. The risk is **sending something that doesn't say what you meant**. Verbis translates your text and then translates the English back to Spanish literally, so you can see what it really says before you send it.
 
 It works for work messages, emails, chats or any everyday text. The translation uses simple, natural English, without going above your real level.
 
+You can also talk to it: ask about a word, ask it to change the tone, or discuss why it chose a translation.
+
 ## How to use it
 
-Write your text and send it. That's it.
+By default it **talks**. It only translates when you ask with `/traducir`.
 
-If you want a specific style, add it on the **first line**:
+### Translating
 
 ```text
-> Estilo: formal
+/traducir
+/estilo: formal
 Quedo atento a sus comentarios sobre la propuesta.
 ```
 
-More style examples:
+- `/traducir` on its own, with no text, opens a field to paste the text.
+- `/estilo:` is optional, goes on its own line before the text and applies to the next translation.
+- If something doesn't convince you, say so in the chat: it tells you what to fix and gets `/traducir` ready.
+
+### Dictionary
 
 ```text
-> Estilo: informal, como hablando con un amigo
-¿Vamos por unas pizzas después de la pega?
+/definición: prueba
+/sinónimo: prueba
+/antónimo: prueba
 ```
+
+Definitions, synonyms and antonyms are written by the Mind, always explained in Spanish, with the part of speech, an example and a WordReference link to check them. If the word exists in both Spanish and English, you get both blocks.
+
+### Other commands
+
+| Command | What it does |
+|---|---|
+| `/inicio` or `/start` | menu with every command |
+| `/debatir` | discusses the last translation |
+| `/limpiar` | returns the text of the last translation, without backticks or notes |
+| `/arquitectura` | link to the diagram of the Mind |
+| `/ayuda`, `/help`, `-help`, `-h` | help |
+
+## Style
+
+Optional, on its own line before the text. It adjusts the tone, register or variety:
 
 ```text
-> Estilo: en espanglish
-Hoy tengo reunión con el equipo para revisar las tareas pendientes.
+/estilo: formal
+/estilo: para un correo a mi jefe
+/estilo: romántico
 ```
 
-```text
-> Estilo: para un correo a un reclutador, cordial y breve
-Me interesa mucho la vacante y me gustaría conversar sobre mi experiencia.
-```
-
-- Both `> Estilo:` and `>Estilo:` work, in any letter case.
-- The keyword is always the Spanish word **"Estilo"** ("style"), on the first line only. `> Style:`, `> Tono:` or any other word is not a command.
-- The style only adjusts how the text is translated: tone, register, language variety or vocabulary. If it asks for something else (analyze, summarize, give an opinion), it's ignored.
+- It only adjusts how the text is translated: tone, register, language variety or vocabulary. If it asks for something else (analyze, summarize, give an opinion), it's ignored and you get a note.
 - Without a style, the translation is casual and natural.
-- Type `-help` to see the help text.
 
 ## What you get back
 
 **If you write in Spanish:**
 
-1. **English translation.** Uncertain words are wrapped in `backticks` with a note below.
-2. **Validation: back to Spanish.** A literal translation of the English above. If it says something different from what you meant, rewrite your text.
+1. **English translation.**
+2. **Notes**, if a word depends on the context. They go below the translation.
+3. **Validation: back to Spanish.** A literal translation of the English above, with no notes. If it says something different from what you meant, rewrite your text.
 
 **If you write in English:** you get the Spanish translation.
 
-Notes are written in Spanish, since the tool is aimed at Spanish speakers.
-
 ### Notes
 
-- `[Nota: "informático" no tiene una traducción directa al inglés; usé "developer"…]`: the translator had to choose between options. The note gives alternatives in case you meant something else.
-- `[Nota: instrucción de estilo ignorada]`: your style line wasn't a translation adjustment.
-- `[Nota: "> Tono:" no es un comando válido; usa "> Estilo:"]`: you used another word instead of "Estilo".
+Notes are written in Spanish, since the tool is aimed at Spanish speakers.
+
+- `[Nota: "informático" puede decir varias cosas; usé "developer"…]`: the translator had to choose between options that change the meaning. The note gives you alternatives.
+- `[Nota: instrucción de estilo ignorada]`: your style wasn't a translation adjustment.
+- `[Nota: Verbis no siempre razona igual…]`: it appears on every translation and reminds you that you can write `/debatir`.
 
 ## Limitations
 
@@ -76,10 +94,10 @@ Always read the validation before sending something important.
 
 | Piece | File | Role |
 |---|---|---|
-| Router | [`Agentes/Enrutador.md`](Agentes/Enrutador.md) | Main agent. Reads the header, detects the language, picks references and calls the translators. It doesn't translate. |
+| Router | [`Agentes/Enrutador.md`](Agentes/Enrutador.md) | Main agent. Talks, runs the commands, detects the language, picks references and calls the translators. It doesn't translate. |
 | ES-EN translator | [`Agentes/Traductor ES-EN.md`](Agentes/Traductor%20ES-EN.md) | Translates meaning, not structure, in simple English. Applies style and references. |
 | EN-ES translator | [`Agentes/Traductor EN-ES.md`](Agentes/Traductor%20EN-ES.md) | Translates literally. Validates in the Spanish flow and translates in the English flow. |
-| References | [`Referencias/`](Referencias) | Fixed translation decisions (for example, words with no direct translation). Only the router reads them and passes them on. |
-| Test cases | [`Testeos/`](Testeos) | Test sentences with style variants and results. Not uploaded to Venice. |
+| References | [`Referencias/`](Referencias) | Fixed translation decisions. Only the router reads them and passes them on. |
+| Diagram | [`docs/arquitectura.en.md`](docs/arquitectura.en.md) | How the Mind is built, step by step. |
 
 The prompts are written in Spanish.
